@@ -1,0 +1,19 @@
+{
+  "name": "harness-self-healing-agent",
+  "version": "1.0.0",
+  "description": "A hands-on experience of Harness AI Engineering building a self-healing coding agent.",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
